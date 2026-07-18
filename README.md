@@ -1,10 +1,10 @@
 # Swiggy Sales Analysis Dashboard .
 
-##Project Objective
+##Project Objective -
 
 The Swiggy Sales Analysis Dashboard is an interactive Excel dashboard designed to analyze food delivery sales performance across different states, cities, food categories, restaurants, and time periods. The project helps stakeholders monitor key business metrics, identify sales trends, evaluate customer ratings, and support data-driven decisions to improve restaurant performance and business growth.
 
-##Purpose
+##Purpose -
 
 Analyze overall sales performance and customer engagement.
 
@@ -18,7 +18,7 @@ Understand customer preferences for Veg and Non-Veg food.
 
 Provide interactive insights for business planning and decision-making.
 
-##Tools & Technologies Used
+##Tools & Technologies Used -
 Microsoft Excel
 
 Pivot Tables
@@ -43,7 +43,7 @@ KPI Cards
 
 Dashboard Design
 
-KPI Metrics
+##KPI Metrics -
 
 The dashboard tracks the following business KPIs:
 
@@ -57,7 +57,8 @@ The dashboard tracks the following business KPIs:
 
 🛒 Total Orders: 197.43K
 
-Key Insights
+##Key Insights-
+
 Generated ₹53.01 Million in total sales.
 
 Maintained an impressive 4.34 average customer rating, reflecting strong customer satisfaction.
@@ -72,3 +73,22 @@ Sales remained relatively stable throughout the months, with stronger performanc
 
 The state-wise sales map highlights regional variations, helping identify high-performing markets.
 
+##Highlights -
+
+📊 Fully interactive Excel Dashboard.
+
+📈 Real-time filtering with dynamic slicers.
+
+🗺️ Geographic sales visualization using an India map.
+
+📅 Multi-level trend analysis (Monthly, Weekly, Daily).
+
+🍽️ Food category performance comparison.
+
+🏙️ Top-performing cities and regional sales analysis.
+
+📌 Executive-level KPI summary for quick business monitoring
+
+📉 Pivot Tables and Pivot Charts used for efficient data aggregation
+
+🎨 Clean and user-friendly dashboard design suitable for business reporting.
